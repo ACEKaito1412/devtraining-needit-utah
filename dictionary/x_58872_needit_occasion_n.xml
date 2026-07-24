@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="f84a1b4d831283109ecf5c65eeaad381" label="Occasion_N" max_length="40" name="x_58872_needit_occasion_n" type="collection">
+        <element attributes="edge_encryption_enabled=true" label="Occasion Date" max_length="40" name="occasion_date" type="glide_date"/>
+        <element attributes="edge_encryption_enabled=true" label="Employee" max_length="40" name="employee" type="string"/>
+        <element attributes="edge_encryption_enabled=true" label="Special Occasion" max_length="40" name="special_occasion" type="string"/>
+    </element>
+</database>
